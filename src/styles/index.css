@@ -1,0 +1,87 @@
+/* Self-hosted brand fonts: Fraunces (display) and Manrope (interface). Work offline, no tracking. */
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/manrope';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Yzelle Active design tokens.
+ * Values are RGB triplets so Tailwind can apply opacity (e.g. bg-surface/40).
+ * Contrast (WCAG AA, 4.5:1 for body text) is checked in docs/architecture/design-system.md.
+ */
+:root,
+[data-theme='light'] {
+  --c-bg: 247 244 236;            /* #F7F4EC warm off-white */
+  --c-surface: 217 212 200;       /* #D9D4C8 soft stone */
+  --c-text: 43 43 43;             /* #2B2B2B charcoal */
+  --c-muted: 92 89 82;            /* #5C5952 secondary text, 6.4:1 on bg */
+  --c-accent: 78 85 72;           /* #4E5548 muted olive */
+  --c-on-accent: 247 244 236;
+  --c-highlight: 197 164 109;     /* #C5A46D gold — decoration only on light */
+  --c-highlight-text: 138 106 51; /* #8A6A33 deep gold — readable gold text */
+  --c-border: 43 43 43;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --c-bg: 17 17 17;               /* #111111 black */
+  --c-surface: 43 43 43;          /* #2B2B2B charcoal */
+  --c-text: 247 244 236;          /* #F7F4EC */
+  --c-muted: 181 176 165;         /* #B5B0A5 */
+  --c-accent: 197 164 109;        /* gold buttons on dark */
+  --c-on-accent: 17 17 17;
+  --c-highlight: 197 164 109;
+  --c-highlight-text: 197 164 109;
+  --c-border: 247 244 236;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-medium tracking-wide;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-accent));
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Respect the phone's "reduce motion" setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

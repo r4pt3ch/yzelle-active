@@ -1,0 +1,1370 @@
+{
+ "activities": [
+  {
+   "slug": "easy-walk-10",
+   "name": "Easy 10-minute walk",
+   "category": "walking",
+   "description": "A relaxed walk at a pace where you can still hold a conversation.",
+   "duration_minutes": 10,
+   "difficulty": "beginner",
+   "instructions": [
+    "Start slowly for the first two minutes.",
+    "Walk tall with relaxed shoulders and an easy arm swing.",
+    "Keep a pace where talking feels comfortable.",
+    "Slow down for the final minute."
+   ],
+   "equipment": [
+    "Comfortable shoes"
+   ],
+   "safety_notes": "Choose a safe, well-lit route. Stop if you feel dizzy, short of breath or unwell."
+  },
+  {
+   "slug": "brisk-walk-20",
+   "name": "Brisk 20-minute walk",
+   "category": "walking",
+   "description": "A purposeful walk that warms you up and lifts your breathing.",
+   "duration_minutes": 20,
+   "difficulty": "intermediate",
+   "instructions": [
+    "Warm up with three minutes of easy walking.",
+    "Increase to a brisk pace where talking takes a little effort.",
+    "Hold that pace for most of the walk.",
+    "Finish with three easy minutes."
+   ],
+   "equipment": [
+    "Comfortable shoes"
+   ],
+   "safety_notes": "Build up gradually if you are new to brisk walking. Carry water on warm days."
+  },
+  {
+   "slug": "morning-stretch-5",
+   "name": "Five-minute morning stretch",
+   "category": "stretching",
+   "description": "Gentle full-body stretches to start the day.",
+   "duration_minutes": 5,
+   "difficulty": "beginner",
+   "instructions": [
+    "Reach both arms overhead and lengthen through your sides for 30 seconds.",
+    "Roll your shoulders slowly forward and back.",
+    "Fold gently forward with soft knees and let your head relax.",
+    "Hold a calf stretch against a wall, 30 seconds each side."
+   ],
+   "equipment": [],
+   "safety_notes": "Stretch to mild tension only, never pain. Breathe slowly throughout."
+  },
+  {
+   "slug": "hip-mobility-10",
+   "name": "Ten-minute hip mobility",
+   "category": "mobility",
+   "description": "Easy movements to help hips feel looser after sitting.",
+   "duration_minutes": 10,
+   "difficulty": "beginner",
+   "instructions": [
+    "Hip circles standing, 10 each direction.",
+    "Slow alternating lunges, holding a support if needed.",
+    "Kneeling hip-flexor stretch, 45 seconds each side.",
+    "Lying knee rocks side to side for one minute."
+   ],
+   "equipment": [
+    "Mat (optional)"
+   ],
+   "safety_notes": "Move within a comfortable range. Use a cushion under your knee if kneeling is uncomfortable."
+  },
+  {
+   "slug": "desk-break",
+   "name": "Desk break reset",
+   "category": "low_impact",
+   "description": "A two-minute break to move between long periods of sitting.",
+   "duration_minutes": 2,
+   "difficulty": "beginner",
+   "instructions": [
+    "Stand up and march on the spot for 30 seconds.",
+    "Do 10 shoulder rolls.",
+    "Do 5 slow sit-to-stands from your chair.",
+    "Take three slow breaths."
+   ],
+   "equipment": [
+    "Sturdy chair"
+   ],
+   "safety_notes": "Use a stable chair that will not roll."
+  },
+  {
+   "slug": "stair-climb",
+   "name": "Take the stairs",
+   "category": "low_impact",
+   "description": "Swap the lift for the stairs at least once today.",
+   "duration_minutes": 3,
+   "difficulty": "beginner",
+   "instructions": [
+    "Use the handrail.",
+    "Climb at a steady pace.",
+    "Pause on a landing whenever you need to."
+   ],
+   "equipment": [],
+   "safety_notes": "Skip this if stairs aggravate a knee or hip problem; a flat walk works too."
+  },
+  {
+   "slug": "outdoor-time-15",
+   "name": "15 minutes outdoors",
+   "category": "outdoor",
+   "description": "Any gentle movement outside: a walk, gardening or playing in the park.",
+   "duration_minutes": 15,
+   "difficulty": "beginner",
+   "instructions": [
+    "Head outside and move in any way you enjoy.",
+    "Notice what you can see and hear around you."
+   ],
+   "equipment": [
+    "Sun protection"
+   ],
+   "safety_notes": "Wear sun protection: hat, sunscreen and sunglasses, especially between 10am and 3pm."
+  },
+  {
+   "slug": "active-recovery-15",
+   "name": "Active recovery",
+   "category": "recovery",
+   "description": "Light movement on a rest day to help your body feel refreshed.",
+   "duration_minutes": 15,
+   "difficulty": "beginner",
+   "instructions": [
+    "Walk easily for 5 minutes.",
+    "Move through gentle stretches for your legs, hips and back.",
+    "Finish with two minutes of slow breathing."
+   ],
+   "equipment": [
+    "Mat (optional)"
+   ],
+   "safety_notes": "Keep everything easy. Rest days are part of training, not a break from it."
+  },
+  {
+   "slug": "warm-up-5",
+   "name": "Five-minute warm-up",
+   "category": "warm_up",
+   "description": "Prepares your body before a workout.",
+   "duration_minutes": 5,
+   "difficulty": "beginner",
+   "instructions": [
+    "March or walk on the spot for one minute.",
+    "Arm circles forward and back.",
+    "10 bodyweight squats to a comfortable depth.",
+    "Gentle side-to-side torso turns."
+   ],
+   "equipment": [],
+   "safety_notes": "Start slowly and increase the range gradually."
+  },
+  {
+   "slug": "cool-down-5",
+   "name": "Five-minute cool-down",
+   "category": "cool_down",
+   "description": "Brings your breathing and heart rate down after exercise.",
+   "duration_minutes": 5,
+   "difficulty": "beginner",
+   "instructions": [
+    "Walk slowly for two minutes.",
+    "Stretch your thighs, calves and chest, 30 seconds each.",
+    "Finish with slow, deep breaths."
+   ],
+   "equipment": [],
+   "safety_notes": "Hold stretches gently. Never bounce."
+  }
+ ],
+ "challenges": [
+  {
+   "slug": "morning-stretch",
+   "title": "5-minute morning stretch",
+   "summary": "Wake up your body gently.",
+   "instructions": [
+    "Follow the five-minute morning stretch."
+   ],
+   "category": "stretch",
+   "difficulty": "beginner",
+   "target_value": 5,
+   "target_unit": "minutes",
+   "points": 10,
+   "safety_notes": "Stretch to mild tension only.",
+   "activity_slug": "morning-stretch-5"
+  },
+  {
+   "slug": "walk-10",
+   "title": "10-minute walk",
+   "summary": "Any pace, anywhere.",
+   "instructions": [
+    "Walk for at least 10 minutes in one go."
+   ],
+   "category": "walk",
+   "difficulty": "beginner",
+   "target_value": 10,
+   "target_unit": "minutes",
+   "points": 10,
+   "safety_notes": "Choose a safe route.",
+   "activity_slug": "easy-walk-10"
+  },
+  {
+   "slug": "walk-20",
+   "title": "20-minute walk",
+   "summary": "A little longer, a little stronger.",
+   "instructions": [
+    "Walk for at least 20 minutes."
+   ],
+   "category": "walk",
+   "difficulty": "intermediate",
+   "target_value": 20,
+   "target_unit": "minutes",
+   "points": 15,
+   "safety_notes": "Build up gradually.",
+   "activity_slug": "brisk-walk-20"
+  },
+  {
+   "slug": "steps-3000",
+   "title": "3,000-step challenge",
+   "summary": "Spread your steps across the day.",
+   "instructions": [
+    "Reach 3,000 steps today, counted on your phone or watch."
+   ],
+   "category": "steps",
+   "difficulty": "beginner",
+   "target_value": 3000,
+   "target_unit": "steps",
+   "points": 10,
+   "safety_notes": "",
+   "activity_slug": null
+  },
+  {
+   "slug": "steps-5000",
+   "title": "5,000-step challenge",
+   "summary": "Keep moving through the day.",
+   "instructions": [
+    "Reach 5,000 steps today, counted on your phone or watch."
+   ],
+   "category": "steps",
+   "difficulty": "intermediate",
+   "target_value": 5000,
+   "target_unit": "steps",
+   "points": 15,
+   "safety_notes": "",
+   "activity_slug": null
+  },
+  {
+   "slug": "mobility-10",
+   "title": "10-minute mobility session",
+   "summary": "Loosen up hips and back.",
+   "instructions": [
+    "Follow the ten-minute hip mobility session."
+   ],
+   "category": "mobility",
+   "difficulty": "beginner",
+   "target_value": 10,
+   "target_unit": "minutes",
+   "points": 10,
+   "safety_notes": "Move within a comfortable range.",
+   "activity_slug": "hip-mobility-10"
+  },
+  {
+   "slug": "take-the-stairs",
+   "title": "Take the stairs",
+   "summary": "Choose stairs over the lift today.",
+   "instructions": [
+    "Take the stairs at least once today."
+   ],
+   "category": "habit",
+   "difficulty": "beginner",
+   "target_value": 1,
+   "target_unit": "times",
+   "points": 5,
+   "safety_notes": "Use the handrail.",
+   "activity_slug": "stair-climb"
+  },
+  {
+   "slug": "move-every-hour",
+   "title": "Move every hour",
+   "summary": "Short breaks add up.",
+   "instructions": [
+    "Stand and move for two minutes, six times during the day."
+   ],
+   "category": "habit",
+   "difficulty": "beginner",
+   "target_value": 6,
+   "target_unit": "times",
+   "points": 10,
+   "safety_notes": "",
+   "activity_slug": "desk-break"
+  },
+  {
+   "slug": "outdoor-activity",
+   "title": "Outdoor activity",
+   "summary": "Fresh air and movement.",
+   "instructions": [
+    "Spend at least 15 minutes moving outdoors."
+   ],
+   "category": "outdoor",
+   "difficulty": "beginner",
+   "target_value": 15,
+   "target_unit": "minutes",
+   "points": 10,
+   "safety_notes": "Wear sun protection.",
+   "activity_slug": "outdoor-time-15"
+  },
+  {
+   "slug": "active-recovery",
+   "title": "Active recovery",
+   "summary": "Easy movement on a rest day.",
+   "instructions": [
+    "Complete 15 minutes of light movement and stretching."
+   ],
+   "category": "recovery",
+   "difficulty": "beginner",
+   "target_value": 15,
+   "target_unit": "minutes",
+   "points": 10,
+   "safety_notes": "Keep it easy.",
+   "activity_slug": "active-recovery-15"
+  }
+ ],
+ "exercises": [
+  {
+   "slug": "bodyweight-squat",
+   "name": "Bodyweight squat",
+   "category": "Lower body",
+   "muscle_groups": [
+    "quadriceps",
+    "glutes"
+   ],
+   "equipment": [],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Stand with feet about hip-width apart.",
+    "Push your hips back and bend your knees as if sitting into a chair.",
+    "Keep your chest lifted and heels down.",
+    "Stand back up by pressing through your whole foot."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "10-12",
+   "safety_notes": "Go only as low as is comfortable. Knees track in line with your toes."
+  },
+  {
+   "slug": "glute-bridge",
+   "name": "Glute bridge",
+   "category": "Lower body",
+   "muscle_groups": [
+    "glutes",
+    "hamstrings"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Lie on your back, knees bent, feet flat.",
+    "Press through your heels to lift your hips.",
+    "Pause at the top, then lower slowly."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "12",
+   "safety_notes": "Avoid arching your lower back at the top."
+  },
+  {
+   "slug": "reverse-lunge",
+   "name": "Reverse lunge",
+   "category": "Lower body",
+   "muscle_groups": [
+    "quadriceps",
+    "glutes"
+   ],
+   "equipment": [],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Stand tall.",
+    "Step one foot back and lower both knees.",
+    "Press through the front foot to return.",
+    "Alternate legs."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8 each side",
+   "safety_notes": "Hold a wall or chair for balance if needed."
+  },
+  {
+   "slug": "step-up",
+   "name": "Step-up",
+   "category": "Lower body",
+   "muscle_groups": [
+    "quadriceps",
+    "glutes"
+   ],
+   "equipment": [
+    "Step or sturdy bench"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Place one foot fully on the step.",
+    "Press through that foot to stand up on the step.",
+    "Step down with control."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "10 each side",
+   "safety_notes": "Use a stable, low step."
+  },
+  {
+   "slug": "goblet-squat",
+   "name": "Goblet squat",
+   "category": "Lower body",
+   "muscle_groups": [
+    "quadriceps",
+    "glutes",
+    "core"
+   ],
+   "equipment": [
+    "Dumbbell or kettlebell"
+   ],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Hold the weight close to your chest.",
+    "Squat down, keeping your elbows inside your knees.",
+    "Stand up tall."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8-10",
+   "safety_notes": "Choose a weight you can control for every rep."
+  },
+  {
+   "slug": "romanian-deadlift",
+   "name": "Romanian deadlift (dumbbell)",
+   "category": "Lower body",
+   "muscle_groups": [
+    "hamstrings",
+    "glutes",
+    "lower back"
+   ],
+   "equipment": [
+    "Dumbbells"
+   ],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Stand holding dumbbells in front of your thighs.",
+    "Soften your knees and hinge at the hips, sliding the weights down your legs.",
+    "Keep your back flat.",
+    "Squeeze your glutes to stand."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8-10",
+   "safety_notes": "Keep a neutral spine. Stop the hinge when your back starts to round."
+  },
+  {
+   "slug": "incline-push-up",
+   "name": "Incline push-up",
+   "category": "Upper body",
+   "muscle_groups": [
+    "chest",
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "Bench, bench-top or wall"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Place your hands on a raised surface, shoulder-width apart.",
+    "Walk your feet back into a straight line.",
+    "Lower your chest towards the surface.",
+    "Press back up."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8-12",
+   "safety_notes": "The higher the surface, the easier the exercise."
+  },
+  {
+   "slug": "push-up",
+   "name": "Push-up",
+   "category": "Upper body",
+   "muscle_groups": [
+    "chest",
+    "shoulders",
+    "triceps",
+    "core"
+   ],
+   "equipment": [],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Start in a high plank, hands under shoulders.",
+    "Lower your body in one straight line.",
+    "Press back up."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "6-12",
+   "safety_notes": "Drop to your knees to keep good form."
+  },
+  {
+   "slug": "dumbbell-row",
+   "name": "One-arm dumbbell row",
+   "category": "Upper body",
+   "muscle_groups": [
+    "upper back",
+    "biceps"
+   ],
+   "equipment": [
+    "Dumbbell",
+    "Bench"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Support one hand and knee on a bench.",
+    "Pull the dumbbell towards your hip.",
+    "Lower slowly."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "10 each side",
+   "safety_notes": "Keep your back flat and neck relaxed."
+  },
+  {
+   "slug": "shoulder-press",
+   "name": "Seated dumbbell shoulder press",
+   "category": "Upper body",
+   "muscle_groups": [
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "Dumbbells",
+    "Bench"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Sit tall with dumbbells at shoulder height.",
+    "Press the weights overhead.",
+    "Lower back to shoulder height with control."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8-10",
+   "safety_notes": "Avoid arching your lower back."
+  },
+  {
+   "slug": "band-pull-apart",
+   "name": "Band pull-apart",
+   "category": "Upper body",
+   "muscle_groups": [
+    "upper back",
+    "rear shoulders"
+   ],
+   "equipment": [
+    "Resistance band"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Hold a band at shoulder height with straight arms.",
+    "Pull the band apart until it touches your chest.",
+    "Return slowly."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "12-15",
+   "safety_notes": "Keep your shoulders down, away from your ears."
+  },
+  {
+   "slug": "lat-pulldown",
+   "name": "Lat pulldown",
+   "category": "Gym workout",
+   "muscle_groups": [
+    "upper back",
+    "biceps"
+   ],
+   "equipment": [
+    "Cable machine"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "gym"
+   ],
+   "instructions": [
+    "Sit with thighs under the pads.",
+    "Pull the bar down towards your upper chest.",
+    "Return with control."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "10-12",
+   "safety_notes": "Do not pull the bar behind your neck."
+  },
+  {
+   "slug": "leg-press",
+   "name": "Leg press",
+   "category": "Gym workout",
+   "muscle_groups": [
+    "quadriceps",
+    "glutes"
+   ],
+   "equipment": [
+    "Leg press machine"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "gym"
+   ],
+   "instructions": [
+    "Sit with feet hip-width on the platform.",
+    "Lower the platform until knees are at a comfortable bend.",
+    "Press back without locking your knees."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "10-12",
+   "safety_notes": "Keep your lower back against the seat."
+  },
+  {
+   "slug": "dead-bug",
+   "name": "Dead bug",
+   "category": "Core",
+   "muscle_groups": [
+    "core"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Lie on your back, arms up, knees bent at 90 degrees.",
+    "Slowly lower the opposite arm and leg.",
+    "Return and switch sides."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8 each side",
+   "safety_notes": "Keep your lower back gently pressed into the floor."
+  },
+  {
+   "slug": "forearm-plank",
+   "name": "Forearm plank",
+   "category": "Core",
+   "muscle_groups": [
+    "core",
+    "shoulders"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Rest on your forearms and toes (or knees).",
+    "Hold your body in a straight line.",
+    "Breathe steadily."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "20-40 sec",
+   "safety_notes": "Stop if your lower back sags or aches."
+  },
+  {
+   "slug": "bird-dog",
+   "name": "Bird dog",
+   "category": "Core",
+   "muscle_groups": [
+    "core",
+    "glutes",
+    "back"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Start on hands and knees.",
+    "Reach one arm forward and the opposite leg back.",
+    "Pause, return, and switch."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "8 each side",
+   "safety_notes": "Move slowly and keep your hips level."
+  },
+  {
+   "slug": "side-plank",
+   "name": "Side plank",
+   "category": "Core",
+   "muscle_groups": [
+    "obliques",
+    "shoulders"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Lie on your side, propped on one forearm.",
+    "Lift your hips into a straight line.",
+    "Hold, then switch sides."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "15-30 sec",
+   "safety_notes": "Bend your bottom knee to make it easier."
+  },
+  {
+   "slug": "marching-in-place",
+   "name": "Marching in place",
+   "category": "Cardio",
+   "muscle_groups": [
+    "legs",
+    "heart"
+   ],
+   "equipment": [],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home"
+   ],
+   "instructions": [
+    "March on the spot, lifting your knees.",
+    "Swing your arms naturally."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "2 min",
+   "safety_notes": "Keep it comfortable. Hold a support if needed."
+  },
+  {
+   "slug": "jumping-jacks",
+   "name": "Low-impact jacks",
+   "category": "Cardio",
+   "muscle_groups": [
+    "legs",
+    "shoulders",
+    "heart"
+   ],
+   "equipment": [],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Step one foot out to the side while raising your arms.",
+    "Return and repeat on the other side."
+   ],
+   "recommended_sets": 3,
+   "recommended_reps": "30 sec",
+   "safety_notes": "This step-out version avoids jumping."
+  },
+  {
+   "slug": "pilates-hundred",
+   "name": "Pilates hundred (modified)",
+   "category": "Pilates",
+   "muscle_groups": [
+    "core"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Lie on your back with knees bent in tabletop.",
+    "Lift your head and shoulders gently.",
+    "Pump your arms in small movements while breathing in for 5 and out for 5."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "50-100 pumps",
+   "safety_notes": "Keep your head down if your neck feels strained."
+  },
+  {
+   "slug": "cat-cow",
+   "name": "Cat-cow",
+   "category": "Yoga",
+   "muscle_groups": [
+    "spine"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Start on hands and knees.",
+    "Arch your back gently as you breathe in.",
+    "Round your back as you breathe out."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "8 breaths",
+   "safety_notes": "Move slowly within a comfortable range."
+  },
+  {
+   "slug": "childs-pose",
+   "name": "Child's pose",
+   "category": "Yoga",
+   "muscle_groups": [
+    "back",
+    "hips"
+   ],
+   "equipment": [
+    "Mat"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Kneel and sit back towards your heels.",
+    "Reach your arms forward and rest your forehead down.",
+    "Breathe slowly."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "30-60 sec",
+   "safety_notes": "Place a cushion between hips and heels if needed."
+  },
+  {
+   "slug": "hamstring-stretch",
+   "name": "Lying hamstring stretch",
+   "category": "Active recovery",
+   "muscle_groups": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "Mat",
+    "Strap (optional)"
+   ],
+   "difficulty": "beginner",
+   "workout_types": [
+    "home",
+    "gym"
+   ],
+   "instructions": [
+    "Lie on your back.",
+    "Raise one straight leg, holding behind the thigh or with a strap.",
+    "Hold, then switch."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "30 sec each side",
+   "safety_notes": "Mild tension only."
+  },
+  {
+   "slug": "easy-jog",
+   "name": "Easy jog",
+   "category": "Running",
+   "muscle_groups": [
+    "legs",
+    "heart"
+   ],
+   "equipment": [
+    "Running shoes"
+   ],
+   "difficulty": "intermediate",
+   "workout_types": [
+    "outdoors"
+   ],
+   "instructions": [
+    "Jog at a pace where you could still speak in short sentences.",
+    "Mix with walking breaks as needed."
+   ],
+   "recommended_sets": 1,
+   "recommended_reps": "10-20 min",
+   "safety_notes": "Build running time gradually week by week."
+  }
+ ],
+ "templates": [
+  {
+   "slug": "beginner-full-body",
+   "name": "Beginner full body",
+   "category": "full_body",
+   "description": "A simple, balanced session for your first weeks.",
+   "difficulty": "beginner",
+   "estimated_minutes": 25,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "bodyweight-squat",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 60
+    },
+    {
+     "exercise": "incline-push-up",
+     "sets": 3,
+     "reps": "8",
+     "rest_seconds": 60
+    },
+    {
+     "exercise": "glute-bridge",
+     "sets": 3,
+     "reps": "12",
+     "rest_seconds": 60
+    },
+    {
+     "exercise": "dumbbell-row",
+     "sets": 3,
+     "reps": "10 each side",
+     "rest_seconds": 60
+    },
+    {
+     "exercise": "dead-bug",
+     "sets": 2,
+     "reps": "8 each side",
+     "rest_seconds": 45
+    }
+   ]
+  },
+  {
+   "slug": "upper-body-strength",
+   "name": "Upper-body strength",
+   "category": "upper_body",
+   "description": "Push and pull for strong shoulders and back.",
+   "difficulty": "intermediate",
+   "estimated_minutes": 30,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "push-up",
+     "sets": 3,
+     "reps": "8",
+     "rest_seconds": 90
+    },
+    {
+     "exercise": "dumbbell-row",
+     "sets": 3,
+     "reps": "10 each side",
+     "rest_seconds": 90
+    },
+    {
+     "exercise": "shoulder-press",
+     "sets": 3,
+     "reps": "8",
+     "rest_seconds": 90
+    },
+    {
+     "exercise": "band-pull-apart",
+     "sets": 3,
+     "reps": "15",
+     "rest_seconds": 60
+    }
+   ]
+  },
+  {
+   "slug": "lower-body-strength",
+   "name": "Lower-body strength",
+   "category": "lower_body",
+   "description": "Squat, hinge and lunge patterns.",
+   "difficulty": "intermediate",
+   "estimated_minutes": 30,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "goblet-squat",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 90
+    },
+    {
+     "exercise": "romanian-deadlift",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 90
+    },
+    {
+     "exercise": "reverse-lunge",
+     "sets": 3,
+     "reps": "8 each side",
+     "rest_seconds": 75
+    },
+    {
+     "exercise": "glute-bridge",
+     "sets": 3,
+     "reps": "12",
+     "rest_seconds": 60
+    }
+   ]
+  },
+  {
+   "slug": "core-workout",
+   "name": "Core workout",
+   "category": "core",
+   "description": "Steady, controlled core work.",
+   "difficulty": "beginner",
+   "estimated_minutes": 15,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "dead-bug",
+     "sets": 3,
+     "reps": "8 each side",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "forearm-plank",
+     "sets": 3,
+     "reps": "30 sec",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "bird-dog",
+     "sets": 3,
+     "reps": "8 each side",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "side-plank",
+     "sets": 2,
+     "reps": "20 sec each side",
+     "rest_seconds": 45
+    }
+   ]
+  },
+  {
+   "slug": "home-20",
+   "name": "20-minute home workout",
+   "category": "home",
+   "description": "No gym needed: bodyweight and space for a mat.",
+   "difficulty": "beginner",
+   "estimated_minutes": 20,
+   "environment": "home",
+   "exercises": [
+    {
+     "exercise": "marching-in-place",
+     "sets": 1,
+     "reps": "2 min",
+     "rest_seconds": 30
+    },
+    {
+     "exercise": "bodyweight-squat",
+     "sets": 3,
+     "reps": "12",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "incline-push-up",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "reverse-lunge",
+     "sets": 2,
+     "reps": "8 each side",
+     "rest_seconds": 45
+    },
+    {
+     "exercise": "forearm-plank",
+     "sets": 2,
+     "reps": "30 sec",
+     "rest_seconds": 45
+    }
+   ]
+  },
+  {
+   "slug": "gym-30",
+   "name": "30-minute gym workout",
+   "category": "gym",
+   "description": "Machines and dumbbells for a full session.",
+   "difficulty": "beginner",
+   "estimated_minutes": 30,
+   "environment": "gym",
+   "exercises": [
+    {
+     "exercise": "leg-press",
+     "sets": 3,
+     "reps": "12",
+     "rest_seconds": 75
+    },
+    {
+     "exercise": "lat-pulldown",
+     "sets": 3,
+     "reps": "12",
+     "rest_seconds": 75
+    },
+    {
+     "exercise": "shoulder-press",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 75
+    },
+    {
+     "exercise": "romanian-deadlift",
+     "sets": 3,
+     "reps": "10",
+     "rest_seconds": 75
+    },
+    {
+     "exercise": "dead-bug",
+     "sets": 2,
+     "reps": "8 each side",
+     "rest_seconds": 45
+    }
+   ]
+  },
+  {
+   "slug": "beginner-mobility",
+   "name": "Beginner mobility",
+   "category": "yoga",
+   "description": "Gentle movement for back, hips and hamstrings.",
+   "difficulty": "beginner",
+   "estimated_minutes": 15,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "cat-cow",
+     "sets": 1,
+     "reps": "8 breaths",
+     "rest_seconds": 15
+    },
+    {
+     "exercise": "bird-dog",
+     "sets": 2,
+     "reps": "6 each side",
+     "rest_seconds": 30
+    },
+    {
+     "exercise": "hamstring-stretch",
+     "sets": 1,
+     "reps": "30 sec each side",
+     "rest_seconds": 15
+    },
+    {
+     "exercise": "childs-pose",
+     "sets": 1,
+     "reps": "60 sec",
+     "rest_seconds": 0
+    }
+   ]
+  },
+  {
+   "slug": "active-recovery",
+   "name": "Active recovery",
+   "category": "active_recovery",
+   "description": "Easy movement for rest days.",
+   "difficulty": "beginner",
+   "estimated_minutes": 15,
+   "environment": "any",
+   "exercises": [
+    {
+     "exercise": "marching-in-place",
+     "sets": 1,
+     "reps": "3 min",
+     "rest_seconds": 30
+    },
+    {
+     "exercise": "cat-cow",
+     "sets": 1,
+     "reps": "8 breaths",
+     "rest_seconds": 15
+    },
+    {
+     "exercise": "glute-bridge",
+     "sets": 2,
+     "reps": "10",
+     "rest_seconds": 30
+    },
+    {
+     "exercise": "hamstring-stretch",
+     "sets": 1,
+     "reps": "30 sec each side",
+     "rest_seconds": 15
+    },
+    {
+     "exercise": "childs-pose",
+     "sets": 1,
+     "reps": "60 sec",
+     "rest_seconds": 0
+    }
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "code": "first_move",
+   "name": "First Move",
+   "description": "You started. That is the hardest part.",
+   "how_to_earn": "Log any walk, movement session or challenge."
+  },
+  {
+   "code": "first_workout",
+   "name": "First Workout",
+   "description": "Your training journey has begun.",
+   "how_to_earn": "Log your first workout."
+  },
+  {
+   "code": "streak_3",
+   "name": "Three-Day Streak",
+   "description": "Three days of showing up.",
+   "how_to_earn": "Be active on 3 days in a row (planned rest days count)."
+  },
+  {
+   "code": "streak_7",
+   "name": "Seven-Day Streak",
+   "description": "A full week of consistency.",
+   "how_to_earn": "Be active on 7 days in a row (planned rest days count)."
+  },
+  {
+   "code": "consistency_30",
+   "name": "Thirty-Day Consistency",
+   "description": "Consistency is becoming a habit.",
+   "how_to_earn": "Be active on 20 of any 30 days."
+  },
+  {
+   "code": "workouts_10",
+   "name": "Ten Workouts",
+   "description": "Ten sessions of purposeful training.",
+   "how_to_earn": "Log 10 workouts."
+  },
+  {
+   "code": "walked_50km",
+   "name": "Fifty Kilometres Walked",
+   "description": "Every step added up.",
+   "how_to_earn": "Walk a total of 50 km."
+  },
+  {
+   "code": "habit_builder",
+   "name": "Habit Builder",
+   "description": "Small actions, repeated.",
+   "how_to_earn": "Complete any habit on 14 days."
+  },
+  {
+   "code": "challenge_champion",
+   "name": "Challenge Champion",
+   "description": "You keep saying yes to the challenge.",
+   "how_to_earn": "Complete 20 daily challenges."
+  },
+  {
+   "code": "stronger_every_week",
+   "name": "Stronger Every Week",
+   "description": "Steady progress, week after week.",
+   "how_to_earn": "Log at least one workout in 4 consecutive weeks."
+  },
+  {
+   "code": "comeback",
+   "name": "Comeback",
+   "description": "Welcome back. Starting again takes strength.",
+   "how_to_earn": "Log activity after 7 or more days away."
+  },
+  {
+   "code": "personal_best",
+   "name": "Personal Best",
+   "description": "You beat your own record.",
+   "how_to_earn": "Set a new personal record in any exercise."
+  }
+ ],
+ "messages": [
+  {
+   "body": "Progress is built through consistency, not perfection.",
+   "category": "consistency",
+   "publish_on": "2026-11-28"
+  },
+  {
+   "body": "Ten minutes still counts. Start where you are.",
+   "category": "movement",
+   "publish_on": "2026-12-01"
+  },
+  {
+   "body": "Strength is quiet. It shows up again tomorrow.",
+   "category": "strength",
+   "publish_on": "2026-12-02"
+  },
+  {
+   "body": "A rest day is part of the plan, not a break from it.",
+   "category": "wellness",
+   "publish_on": "2026-12-03"
+  },
+  {
+   "body": "You do not need to feel ready. You need to begin.",
+   "category": "confidence",
+   "publish_on": "2026-12-04"
+  },
+  {
+   "body": "Discipline is choosing what you want most over what you want now.",
+   "category": "discipline",
+   "publish_on": "2026-12-05"
+  },
+  {
+   "body": "Move in a way that feels good today.",
+   "category": "movement",
+   "publish_on": "2026-12-06"
+  },
+  {
+   "body": "Small steps, repeated, become who you are.",
+   "category": "growth",
+   "publish_on": "2026-12-07"
+  },
+  {
+   "body": "Missed a day? Simply begin again.",
+   "category": "consistency",
+   "publish_on": "2026-12-08"
+  },
+  {
+   "body": "Your pace is the right pace.",
+   "category": "confidence",
+   "publish_on": "2026-12-09"
+  },
+  {
+   "body": "Strong is a feeling before it is a number.",
+   "category": "strength",
+   "publish_on": "2026-12-10"
+  },
+  {
+   "body": "Notice how you feel after you move. Remember it.",
+   "category": "wellness",
+   "publish_on": "2026-12-11"
+  },
+  {
+   "body": "Plan the week. Then be kind to yourself when it changes.",
+   "category": "discipline",
+   "publish_on": "2026-12-12"
+  },
+  {
+   "body": "Every session is a vote for the person you are becoming.",
+   "category": "growth",
+   "publish_on": "2026-12-13"
+  }
+ ]
+}
